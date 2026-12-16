@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12315b">
+<title>전월세 전환율 계산기 · 중개보수(복비) · 전세안심 진단 | 전세·월세 계산기 2026</title>
+<meta name="description" content="2026년 12월 기준금리 3.25%로 계산하는 전월세 전환율 계산기. 법정 상한 5.25% 초과 여부, 계약갱신청구권 5% 상한, 주택 중개보수 요율표(부가세 포함·별도), 전세가율·부채비율과 HUG·SGI 전세보증 가입 가능 여부까지 한 페이지에서 무료로 확인하세요.">
+<meta name="keywords" content="전월세 전환율 계산기, 전세 월세 환산, 법정 전환율 상한 5.25%, 계약갱신청구권 5% 상한, 부동산 중개보수 계산기, 복비 계산, 전세가율, 부채비율, 전세보증금반환보증, HUG 126%, 깡통전세, 전세사기 예방">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://rent.1yeol.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="전세·월세 계산기">
+<meta property="og:title" content="전세를 월세로, 이 조건 합법일까? — 전월세 전환율·복비·전세안심 진단">
+<meta property="og:description" content="법정 전환율 상한 5.25%, 중개보수 상한요율, HUG·SGI 보증 한도까지 숫자로 바로 판정합니다.">
+<meta property="og:url" content="https://rent.1yeol.com/">
+<meta property="og:image" content="https://rent.1yeol.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="전월세 전환율·중개보수·전세안심 진단 (2026)">
+<meta name="twitter:description" content="기준금리 3.25% 반영. 전환율 상한 초과 여부와 보증보험 가입 한도를 3초 만에 확인하세요.">
+<meta name="twitter:image" content="https://rent.1yeol.com/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312315b'/%3E%3Cpath d='M16 30 32 17l16 13' fill='none' stroke='%23f0c46a' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M21 30v17h22V30' fill='none' stroke='%23f0c46a' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M29 47v-9h6v9' fill='none' stroke='%23f0c46a' stroke-width='3.6' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=20261216">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3132562341790872" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://rent.1yeol.com/#app",
+      "name": "전세·월세 계산기 — 전월세 전환율·중개보수·전세안심 진단",
+      "url": "https://rent.1yeol.com/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "부동산 계산기",
+      "operatingSystem": "Web",
+      "inLanguage": "ko-KR",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "description": "한국은행 기준금리 3.25%(2026.11.26)와 주택임대차보호법 시행령 제9조로 법정 전월세전환율 상한 5.25%를 계산하고, 전세↔월세를 상호 환산합니다. 계약갱신청구권 5% 상한, 공인중개사법 시행규칙 별표 1의 주택 중개보수 상한요율(2021.10.19 시행), 전세가율·부채비율과 HUG·HF·SGI 전세보증 가입 한도까지 함께 진단하는 무료 웹 계산기입니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "전세↔월세 상호 환산과 법정 전환율 상한(기준금리+2%p, 연 10% 중 낮은 비율) 초과 진단",
+        "전환율별 월세·전세 환산 비교표",
+        "계약갱신청구권 5% 상한 계산(보증금+월세×12 총액 기준)",
+        "주택 중개보수 상한요율 계산(매매·임대차, 한도액, 부가세 10% 포함·별도)",
+        "전세가율·부채비율 3단계 안전진단과 HUG·HF·SGI 보증보험 가입 한도",
+        "전세사기 예방 체크리스트 11항목"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://rent.1yeol.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2026년 12월 법정 전월세전환율 상한은 몇 %인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "연 5.25%입니다. 주택임대차보호법 제7조의2는 전환율 상한을 '연 10%'와 '한국은행 기준금리 + 연 2%p' 중 낮은 비율로 정하고, 시행령 제9조가 그 10%와 2%p를 규정합니다. 2026년 11월 26일 금융통화위원회가 기준금리를 3.25%로 올려 3.25% + 2%p = 5.25%가 적용됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "전환율 상한을 넘겨 월세를 받으면 어떻게 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "초과분은 효력이 없습니다. 주택임대차보호법 제10조는 이 법을 위반한 약정으로 임차인에게 불리한 부분을 무효로 하고, 제10조의2는 초과 지급한 차임의 반환을 청구할 수 있게 합니다. 전세 3억원 중 5천만원을 남기고 6%로 전환해 월 125만원을 받았다면, 상한 5.25% 기준 월 109만 3,750원을 넘는 월 15만 6,250원은 반환 대상이 됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "계약갱신 때 임대료를 5%까지 올릴 수 있다는데 무엇의 5%인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "보증금과 월세를 합친 금액의 5%입니다. 보증금 + (월세 × 12)로 총액을 구한 뒤 그 5%를 넘지 못합니다(주택임대차보호법 제6조의3 제3항, 제7조 제2항). 예를 들어 보증금 2억원·월세 50만원이면 총액 2억 600만원이고, 5%를 더한 상한은 2억 1,630만원입니다. 보증금만 올린다면 2억 1,030만원까지, 월세만 올린다면 월 135만 8,333원까지 가능합니다. 보증금을 3,000만원 올려 2억 3,000만원으로 하면 총액이 2억 3,600만원이 되어 상한을 넘습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "중개보수(복비)는 얼마까지 줘야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "주택 중개보수는 공인중개사법 시행규칙 별표 1의 상한요율과 한도액을 넘을 수 없고, 그 안에서 협의해 정합니다. 매매 2억~9억원은 0.4%, 9억~12억원은 0.5%, 15억원 이상은 0.7%이고, 임대차는 1억~6억원 0.3%, 6억~12억원 0.4%, 15억원 이상 0.6%입니다. 5천만원 미만은 매매 0.6%(한도 25만원), 임대차 0.5%(한도 20만원)입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "월세 계약의 중개보수는 어떤 금액에 요율을 곱하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "보증금 + (월세 × 100)으로 거래금액을 산정합니다. 이 금액이 5천만원 미만이면 보증금 + (월세 × 70)으로 다시 계산합니다. 예를 들어 보증금 1,000만원·월세 50만원이면 1,000만원 + 5,000만원 = 6,000만원이 거래금액이 되어 임대차 0.4% 구간, 상한 24만원이 됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "전세보증금반환보증은 어떤 집에 가입할 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "HUG·HF는 보증금과 선순위 채권의 합이 주택가격의 90% 이내여야 합니다. 주택가격은 시세(KB시세·부동산테크)를 먼저 보고, 없으면 공시가격의 140%로 계산합니다. 이 때문에 선순위가 없는 빌라는 보증금이 공시가격의 126%(140%×90%)를 넘으면 가입이 안 되고, SGI서울보증은 공시가격 130%를 쓰므로 117%가 같은 자리의 숫자입니다. 보증금 한도는 HUG·HF 기준 수도권 7억원, 그 외 5억원입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "전세가율이 몇 %면 위험한가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "이 계산기는 전세가율 70% 이하를 안전, 80% 이하를 주의, 80% 초과를 위험으로 봅니다. 여기에 선순위 근저당까지 더한 부채비율((선순위 + 보증금) ÷ 매매가)이 80% 이하면 안전, 90% 이하면 주의, 90% 초과면 위험으로 보고 둘 중 나쁜 쪽을 최종 판정으로 씁니다. 전세가율 80%를 넘으면 집값이 20%만 떨어져도 보증금이 매매가를 넘습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 보증금·시세 정보가 서버로 전송되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아니요. 모든 계산은 브라우저 안에서만 이루어지고 입력값은 어디에도 저장·전송되지 않습니다. 새로고침하면 입력값은 사라집니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="전세·월세 계산기 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 11v9h13v-9"/><path d="M10 20v-6h4v6"/></svg>
+      </span>
+      <span class="brand-text">전세·월세 계산기</span>
+    </a>
+    <span class="head-badge" title="법정 기준일">2026.12 기준</span>
+    <a class="head-cta" href="#safe">전세 안심진단</a>
+  </div>
+</header>
+
+<nav class="tabbar" aria-label="계산기 바로가기">
+  <div class="wrap tabbar-in">
+    <a class="tab is-on" href="#convert">01 전환율</a>
+    <a class="tab" href="#renew">02 갱신 5%</a>
+    <a class="tab" href="#broker">03 중개보수</a>
+    <a class="tab" href="#safe">04 안심진단</a>
+    <a class="tab" href="#tips">05 체크리스트</a>
+    <a class="tab" href="#rates">06 기준표</a>
+    <a class="tab" href="#faq">07 FAQ</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">기준금리 3.25% · 법정 전환율 상한 5.25%</p>
+        <h1>전세를 월세로,<br><span class="hl"><em>이 조건</em></span> 합법일까?</h1>
+        <p class="hero-lead">
+          보증금과 월세만 넣으면 <strong>법정 전환율 상한</strong>을 넘는지 바로 판정합니다.
+          갱신 5% 상한, 중개보수, 전세보증 가입 한도까지 이 페이지에서 끝내세요.
+        </p>
+        <div class="hero-facts">
+          <ul>
+            <li><span>5.25%</span>전환율 상한</li>
+            <li><span>0.3~0.7%</span>중개보수 요율</li>
+            <li><span>0원</span>회원가입·이용료</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cap-card">
+        <p class="cap-card-title">2026년 12월 법정 상한</p>
+        <div class="cap-eq">
+          <div class="cap-row"><span>연 10%</span><em>와</em></div>
+          <div class="cap-row"><span>기준금리 3.25% + 2%p</span><em>중 낮은 비율</em></div>
+        </div>
+        <p class="cap-result"><b>5.25%</b><small>연 전환율</small></p>
+        <p class="cap-note">주택임대차보호법 제7조의2 · 시행령 제9조 · 한국은행 2026.11.26 결정</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 광고 ① 상단 디스플레이 ═══════════════════════════════════════════════
+       위치 : 히어로 아래 · 본문 섹션 01 위 (첫 화면 하단)
+       형식 : 디스플레이 광고(가로형) — 데스크톱 970×90 / 모바일 320×100
+       배포 시 : 애드센스 &gt; 광고 &gt; 디스플레이 광고에서 이 사이트 전용 슬롯을 발급한 뒤
+                아래 주석을 풀고 data-ad-slot 값만 교체하면 됩니다. (다른 두 광고와 슬롯이 겹치지 않게)
+       <ins class="adsbygoogle" style="display:block"
+            data-ad-client="ca-pub-3132562341790872"
+            data-ad-slot="0000000001" data-ad-format="horizontal"
+            data-full-width-responsive="false"></ins>
+       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <div class="wrap">
+    <aside class="ad-wrap ad-top" data-ad-position="top-display" aria-label="광고 영역">
+      <p class="ad-note">ADVERTISEMENT · 상단 디스플레이</p>
+      <div class="ad-slot-box">
+        <span>상단 디스플레이 광고 자리</span>
+        <small>data-ad-slot="0000000001" · data-ad-format="horizontal" · 970×90 / 320×100</small>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 01 전환율 -->
+  <section id="convert" class="tool">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">01</span>
+        <div>
+          <h2>전월세 전환율 계산기 <span class="h2-sub">전세 ↔ 월세</span></h2>
+          <p>전세보증금을 월세로 바꾸면 월세가 얼마인지, 임대인이 제시한 전환율이 법정 상한을 넘는지 계산합니다. 반대로 월세 조건을 전세로 환산해 어느 쪽이 유리한지도 볼 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="tool-grid">
+        <form class="card form-card" id="convert-form" autocomplete="off" onsubmit="return false">
+          <fieldset class="field">
+            <legend>무엇을 계산할까요</legend>
+            <div class="seg seg-2" role="radiogroup" aria-label="전환 방향">
+              <label><input type="radio" name="dir" value="deposit" checked><span>전세 → 월세</span></label>
+              <label><input type="radio" name="dir" value="rent"><span>월세 → 전세</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field" id="fld-total">
+            <label for="c-total" id="c-total-label">전환할 전세보증금</label>
+            <div class="input-suffix">
+              <input type="text" id="c-total" value="300,000,000" inputmode="numeric">
+              <span>원</span>
+            </div>
+            <div class="chips" aria-label="보증금 빠른 선택">
+              <button type="button" class="chip" data-fill="c-total" data-value="200000000">2억</button>
+              <button type="button" class="chip" data-fill="c-total" data-value="300000000">3억</button>
+              <button type="button" class="chip" data-fill="c-total" data-value="500000000">5억</button>
+            </div>
+            <p class="hint" id="c-total-hint">월세로 바꾸려는 전세보증금 전액입니다.</p>
+          </div>
+
+          <div class="field">
+            <label for="c-remain">남길 보증금 <span class="opt">월세보증금</span></label>
+            <div class="input-suffix">
+              <input type="text" id="c-remain" value="50,000,000" inputmode="numeric">
+              <span>원</span>
+            </div>
+            <div class="chips" aria-label="남길 보증금 빠른 선택">
+              <button type="button" class="chip" data-fill="c-remain" data-value="0">0원</button>
+              <button type="button" class="chip" data-fill="c-remain" data-value="30000000">3천만</button>
+              <button type="button" class="chip" data-fill="c-remain" data-value="50000000">5천만</button>
+              <button type="button" class="chip" data-fill="c-remain" data-value="100000000">1억</button>
+            </div>
+            <p class="hint">전환하지 않고 보증금으로 남겨 둘 금액입니다.</p>
+          </div>
+
+          <div class="field" id="fld-monthly" hidden>
+            <label for="c-monthly">현재 월세</label>
+            <div class="input-suffix">
+              <input type="text" id="c-monthly" value="700,000" inputmode="numeric">
+              <span>원 / 월</span>
+            </div>
+            <p class="hint">임대인이 제시한 월세를 넣으면 실효 전환율을 계산합니다.</p>
+          </div>
+
+          <div class="field">
+            <label for="c-rate">적용 전환율 <span class="opt">연 %</span></label>
+            <div class="input-suffix">
+              <input type="text" id="c-rate" value="5.25" inputmode="decimal">
+              <span>%</span>
+            </div>
+            <div class="chips" id="c-rate-chips" aria-label="전환율 빠른 선택">
+              <button type="button" class="chip is-on" data-rate="5.25">법정 상한 5.25%</button>
+              <button type="button" class="chip" data-rate="4.5">4.5%</button>
+              <button type="button" class="chip" data-rate="5">5%</button>
+              <button type="button" class="chip" data-rate="6">6%</button>
+            </div>
+            <p class="hint">임대인이 제시한 전환율을 넣어 보세요. 상한을 넘으면 초과분을 계산해 드립니다.</p>
+          </div>
+        </form>
+
+        <div class="card result-card" aria-live="polite">
+          <div class="res-head">
+            <div>
+              <h3 id="c-big-label">전환하면 받게 되는 월세</h3>
+              <p id="c-big-sub">–</p>
+            </div>
+            <span class="res-badge" id="c-badge">–</span>
+          </div>
+          <div class="net-box">
+            <p class="net-amount"><span id="c-big">0</span><small id="c-big-unit">원 / 월</small></p>
+          </div>
+          <ul class="ded-list">
+            <li><span id="c-converted-label">전환 대상 보증금</span><b id="c-converted">–</b></li>
+            <li><span>적용 전환율</span><b id="c-rate-out">–</b></li>
+            <li><span>법정 상한</span><b id="c-cap-out">–</b></li>
+            <li><span>상한 대비</span><b id="c-gap">–</b></li>
+            <li><span id="c-annual-label">연 이자 상당액</span><b id="c-annual">–</b></li>
+            <li><span id="c-capbase-label">상한 기준 월세</span><b id="c-capbase">–</b></li>
+            <li class="sum"><span id="c-diff-label">차액</span><b id="c-diff">–</b></li>
+          </ul>
+          <div class="advice">
+            <h4>이 숫자를 볼 때</h4>
+            <ul id="c-advice"></ul>
+          </div>
+          <p class="fine" id="c-note"></p>
+        </div>
+      </div>
+
+      <div class="card sub-card">
+        <div class="sub-head">
+          <h3>전환율별 환산표</h3>
+          <p>같은 보증금을 다른 전환율로 바꾸면 얼마가 되는지 비교해 보세요. 법정 상한 행이 강조됩니다.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="compare">
+            <caption>입력한 보증금 기준 · 단위 원</caption>
+            <thead>
+              <tr><th scope="col">전환율</th><th scope="col" id="c-th-primary">월세</th><th scope="col" id="c-th-secondary">연 임대료</th></tr>
+            </thead>
+            <tbody id="c-tbody"></tbody>
+          </table>
+        </div>
+        <p class="scroll-hint">표는 좌우로 넘겨 볼 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 갱신 5% -->
+  <section id="renew" class="tool alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">02</span>
+        <div>
+          <h2>계약갱신청구권 5% 상한 계산기 <span class="h2-sub">임대차 3법</span></h2>
+          <p>재계약 때 임대인이 얼마까지 올릴 수 있는지 계산합니다. 상한은 보증금과 월세를 합친 <strong>총액</strong> 기준이고, 임차인은 1회·2년 갱신을 요구할 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="tool-grid">
+        <form class="card form-card" id="renew-form" autocomplete="off" onsubmit="return false">
+          <div class="field-row">
+            <div class="field">
+              <label for="r-deposit">현재 보증금</label>
+              <div class="input-suffix">
+                <input type="text" id="r-deposit" value="200,000,000" inputmode="numeric">
+                <span>원</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="r-monthly">현재 월세</label>
+              <div class="input-suffix">
+                <input type="text" id="r-monthly" value="500,000" inputmode="numeric">
+                <span>원</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="r-cap">적용 상한 <span class="opt">법정 5%</span></label>
+            <div class="input-suffix">
+              <input type="text" id="r-cap" value="5" inputmode="decimal">
+              <span>%</span>
+            </div>
+            <p class="hint">법정 상한은 5%입니다. 지자체가 조례로 5% 이내에서 달리 정할 수 있어 직접 바꿀 수 있게 두었습니다.</p>
+          </div>
+
+          <div class="fieldset-box">
+            <p class="fieldset-title">제안받은 새 조건이 있다면</p>
+            <div class="field-row">
+              <div class="field">
+                <label for="r-new-deposit">새 보증금</label>
+                <div class="input-suffix">
+                  <input type="text" id="r-new-deposit" value="200,000,000" inputmode="numeric">
+                  <span>원</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="r-new-monthly">새 월세</label>
+                <div class="input-suffix">
+                  <input type="text" id="r-new-monthly" value="525,000" inputmode="numeric">
+                  <span>원</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+
+        <div class="card result-card" aria-live="polite">
+          <div class="res-head">
+            <div>
+              <h3>증액할 수 있는 최대치</h3>
+              <p>보증금 + 월세 × 12 총액 기준</p>
+            </div>
+            <span class="res-badge" id="r-badge">–</span>
+          </div>
+          <div class="net-box">
+            <p class="net-label">현재 총액</p>
+            <p class="net-amount small"><span id="r-total">–</span></p>
+            <p class="net-year">5% 상한 총액 <b id="r-max">–</b></p>
+          </div>
+          <ul class="ded-list">
+            <li><span>보증금만 올릴 때 최대</span><b id="r-maxdep">–</b></li>
+            <li><span>월세만 올릴 때 최대</span><b id="r-maxmon">–</b></li>
+            <li><span>올릴 수 있는 폭</span><b id="r-max-gain">–</b></li>
+            <li><span>제안받은 조건 총액</span><b id="r-new-total">–</b></li>
+            <li><span>제안 조건 인상률</span><b id="r-new-rate">–</b></li>
+            <li class="sum"><span>상한 판정</span><b id="r-new-gap">–</b></li>
+          </ul>
+          <div class="advice">
+            <h4>같이 확인하세요</h4>
+            <ul id="r-advice"></ul>
+          </div>
+          <p class="fine">주택임대차보호법 제6조의3(계약갱신 요구 등) 제2항·제3항, 제7조(차임 등의 증감청구권) 제2항. 갱신요구권은 1회에 한해 2년간 행사할 수 있고, 증액은 마지막 증액 후 1년이 지나야 청구할 수 있습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 중개보수 -->
+  <section id="broker" class="tool">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">03</span>
+        <div>
+          <h2>중개보수(복비) 계산기 <span class="h2-sub">2021.10.19 요율표</span></h2>
+          <p>매매·임대차 상한요율과 한도액으로 중개보수를 계산합니다. 중개보수는 상한 이내에서 협의해 정하는 것이므로, 여기 나오는 금액은 <strong>최대치</strong>입니다.</p>
+        </div>
+      </div>
+
+      <div class="tool-grid">
+        <form class="card form-card" id="broker-form" autocomplete="off" onsubmit="return false">
+          <fieldset class="field">
+            <legend>거래 종류</legend>
+            <div class="seg seg-2" role="radiogroup" aria-label="거래 종류">
+              <label><input type="radio" name="b-type" value="sale" checked><span>매매 · 교환</span></label>
+              <label><input type="radio" name="b-type" value="lease"><span>임대차 (전세·월세)</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="b-amount" id="b-amount-label">매매가</label>
+            <div class="input-suffix">
+              <input type="text" id="b-amount" value="600,000,000" inputmode="numeric">
+              <span>원</span>
+            </div>
+            <div class="chips" aria-label="금액 빠른 선택">
+              <button type="button" class="chip" data-fill="b-amount" data-value="300000000">3억</button>
+              <button type="button" class="chip" data-fill="b-amount" data-value="600000000">6억</button>
+              <button type="button" class="chip" data-fill="b-amount" data-value="900000000">9억</button>
+              <button type="button" class="chip" data-fill="b-amount" data-value="1500000000">15억</button>
+            </div>
+            <p class="hint">매매는 매매가, 임대차는 보증금을 넣습니다.</p>
+          </div>
+
+          <div class="field">
+            <label class="check check-inline" for="b-monthly-on">
+              <input type="checkbox" id="b-monthly-on">
+              <span>월세가 있는 계약입니다 (보증금 + 월세)</span>
+            </label>
+            <div id="b-monthly-field" hidden>
+              <label for="b-monthly">월세</label>
+              <div class="input-suffix">
+                <input type="text" id="b-monthly" value="500,000" inputmode="numeric">
+                <span>원 / 월</span>
+              </div>
+              <p class="hint">거래가액 = 보증금 + (월세 × 100). 이 금액이 5천만원 미만이면 월세 × 70으로 다시 계산합니다.</p>
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend>부가세</legend>
+            <div class="seg seg-2" role="radiogroup" aria-label="부가세">
+              <label><input type="radio" name="b-vat" value="separate" checked><span>별도 (10% 추가)</span></label>
+              <label><input type="radio" name="b-vat" value="included"><span>포함 (상한액 안에)</span></label>
+            </div>
+            <p class="hint">일반과세 중개사는 부가세를 별도로 청구할 수 있고, 간이과세자는 보수에 부가세를 포함해 받습니다.</p>
+          </fieldset>
+        </form>
+
+        <div class="card result-card" aria-live="polite">
+          <div class="res-head">
+            <div>
+              <h3>중개보수 상한</h3>
+              <p id="b-deal-note">–</p>
+            </div>
+            <span class="res-badge" id="b-badge">–</span>
+          </div>
+          <div class="net-box">
+            <p class="net-label">청구 가능한 최대 금액</p>
+            <p class="net-amount"><span id="b-total">–</span></p>
+          </div>
+          <ul class="ded-list">
+            <li><span>거래금액</span><b id="b-deal">–</b></li>
+            <li><span>해당 구간</span><b id="b-bracket">–</b></li>
+            <li><span>상한요율</span><b id="b-rate">–</b></li>
+            <li><span>한도액</span><b id="b-cap">–</b></li>
+            <li><span>중개보수</span><b id="b-fee">–</b></li>
+            <li><span id="b-vat-label">부가세(10% 별도)</span><b id="b-vat">–</b></li>
+            <li class="sum"><span>합계</span><b id="b-total-dup">–</b></li>
+          </ul>
+          <div class="advice">
+            <h4>이 금액은 최대치입니다</h4>
+            <ul>
+              <li>중개보수는 상한요율과 한도액을 넘을 수 없고, 그 안에서 의뢰인과 협의해 정합니다.</li>
+              <li>실비(교통비·광고비 등)는 별도로 청구할 수 있지만, 무엇에 얼마를 쓰는지 사전에 설명받고 영수증을 받으세요.</li>
+              <li>부가세는 중개사가 일반과세자인지 간이과세자인지에 따라 달라집니다.</li>
+            </ul>
+          </div>
+          <p class="fine" id="b-note"></p>
+        </div>
+      </div>
+
+      <div class="card sub-card">
+        <div class="sub-head">
+          <h3>주택 중개보수 상한요율표</h3>
+          <p>공인중개사법 시행규칙 [별표 1](2021.10.19 신설) · 시·도 조례 공통. 지금 계산 중인 구간이 강조됩니다.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="rate-table" id="b-table">
+            <caption>단위: 거래금액 원, 요율 %</caption>
+            <thead>
+              <tr><th scope="col">거래</th><th scope="col">거래금액</th><th scope="col">상한요율</th><th scope="col">한도액</th></tr>
+            </thead>
+            <tbody>
+              <tr data-broker-type="sale" data-broker-row="0"><th scope="row">매매·교환</th><td>5천만원 미만</td><td>0.6%</td><td>25만원</td></tr>
+              <tr data-broker-type="sale" data-broker-row="1"><th scope="row">매매·교환</th><td>5천만 ~ 2억원</td><td>0.5%</td><td>80만원</td></tr>
+              <tr data-broker-type="sale" data-broker-row="2"><th scope="row">매매·교환</th><td>2억 ~ 9억원</td><td>0.4%</td><td>없음</td></tr>
+              <tr data-broker-type="sale" data-broker-row="3"><th scope="row">매매·교환</th><td>9억 ~ 12억원</td><td>0.5%</td><td>없음</td></tr>
+              <tr data-broker-type="sale" data-broker-row="4"><th scope="row">매매·교환</th><td>12억 ~ 15억원</td><td>0.6%</td><td>없음</td></tr>
+              <tr data-broker-type="sale" data-broker-row="5"><th scope="row">매매·교환</th><td>15억원 이상</td><td>0.7%</td><td>없음</td></tr>
+              <tr data-broker-type="lease" data-broker-row="0"><th scope="row">임대차 등</th><td>5천만원 미만</td><td>0.5%</td><td>20만원</td></tr>
+              <tr data-broker-type="lease" data-broker-row="1"><th scope="row">임대차 등</th><td>5천만 ~ 1억원</td><td>0.4%</td><td>30만원</td></tr>
+              <tr data-broker-type="lease" data-broker-row="2"><th scope="row">임대차 등</th><td>1억 ~ 6억원</td><td>0.3%</td><td>없음</td></tr>
+              <tr data-broker-type="lease" data-broker-row="3"><th scope="row">임대차 등</th><td>6억 ~ 12억원</td><td>0.4%</td><td>없음</td></tr>
+              <tr data-broker-type="lease" data-broker-row="4"><th scope="row">임대차 등</th><td>12억 ~ 15억원</td><td>0.5%</td><td>없음</td></tr>
+              <tr data-broker-type="lease" data-broker-row="5"><th scope="row">임대차 등</th><td>15억원 이상</td><td>0.6%</td><td>없음</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="scroll-hint">표는 좌우로 넘겨 볼 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 광고 ② 중간 인아티클 ═══════════════════════════════════════════════
+       위치 : 섹션 03(중개보수)와 04(안심진단) 사이 · 본문 흐름 안
+       형식 : 인아티클 광고(가변형) — data-ad-format="fluid" + data-ad-layout="in-article"
+       배포 시 : 애드센스 &gt; 광고 &gt; 인아티클 광고에서 슬롯을 발급한 뒤 주석을 풀고
+                data-ad-slot / data-ad-layout-key 값을 교체하세요. (상단·하단과 다른 슬롯)
+       <ins class="adsbygoogle" style="display:block;text-align:center"
+            data-ad-layout="in-article" data-ad-format="fluid"
+            data-ad-client="ca-pub-3132562341790872"
+            data-ad-slot="0000000002"></ins>
+       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <div class="wrap">
+    <aside class="ad-wrap ad-mid" data-ad-position="mid-inarticle" aria-label="광고 영역">
+      <div class="ad-article-note">
+        <p class="ad-note">ADVERTISEMENT · 중간 인아티클</p>
+        <div class="ad-slot-box">
+          <span>인아티클 광고 자리</span>
+          <small>data-ad-slot="0000000002" · data-ad-format="fluid" · data-ad-layout="in-article"</small>
+        </div>
+        <p class="ad-body-note">아래는 전세 계약 전에 확인할 항목을 정리한 글이 이어집니다.</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 04 안심진단 -->
+  <section id="safe" class="tool alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">04</span>
+        <div>
+          <h2>전세사기 예방 안심진단 <span class="h2-sub">전세가율 · 부채비율</span></h2>
+          <p>매매 시세와 선순위 근저당(채권최고액), 내 보증금을 넣으면 전세가율과 부채비율로 안전·주의·위험을 판정하고, HUG·HF·SGI 전세보증 가입 가능 여부까지 확인합니다.</p>
+        </div>
+      </div>
+
+      <div class="tool-grid">
+        <form class="card form-card" id="safe-form" autocomplete="off" onsubmit="return false">
+          <div class="field-row">
+            <div class="field">
+              <label for="s-type">주택 유형</label>
+              <select id="s-type">
+                <option value="apartment">아파트 · 주거용 오피스텔</option>
+                <option value="rowhouse">연립 · 다세대</option>
+                <option value="dagagu">단독 · 다가구</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>지역 <span class="opt">보증금 한도</span></label>
+              <div class="seg seg-2" role="radiogroup" aria-label="지역">
+                <label><input type="radio" name="s-region" value="capital" checked><span>수도권</span></label>
+                <label><input type="radio" name="s-region" value="other"><span>그 외</span></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="s-market">매매 시세 <span class="opt">KB시세 등</span></label>
+            <div class="input-suffix">
+              <input type="text" id="s-market" value="400,000,000" inputmode="numeric">
+              <span>원</span>
+            </div>
+            <div class="chips" aria-label="시세 빠른 선택">
+              <button type="button" class="chip" data-fill="s-market" data-value="250000000">2.5억</button>
+              <button type="button" class="chip" data-fill="s-market" data-value="400000000">4억</button>
+              <button type="button" class="chip" data-fill="s-market" data-value="600000000">6억</button>
+            </div>
+            <p class="hint">부동산 앱의 시세나 최근 실거래가를 넣으세요. 비워 두면 공시가격 × 140%로 계산합니다.</p>
+          </div>
+
+          <div class="field">
+            <label for="s-official">공시가격 <span class="opt">선택</span></label>
+            <div class="input-suffix">
+              <input type="text" id="s-official" value="250,000,000" inputmode="numeric">
+              <span>원</span>
+            </div>
+            <p class="hint">공시가격 기준 한도(126% 룰)를 함께 계산합니다. 부동산공시가격알리미에서 확인할 수 있습니다.</p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="s-senior">선순위 근저당 <span class="opt">채권최고액</span></label>
+              <div class="input-suffix">
+                <input type="text" id="s-senior" value="0" inputmode="numeric">
+                <span>원</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="s-other">다른 임차인 보증금 <span class="opt">선택</span></label>
+              <div class="input-suffix">
+                <input type="text" id="s-other" value="0" inputmode="numeric">
+                <span>원</span>
+              </div>
+            </div>
+          </div>
+          <p class="hint">등기부등본 을구의 근저당권 채권최고액을 넣으세요. 다가구는 다른 임차인의 확정일자 보증금도 선순위로 합산합니다.</p>
+
+          <div class="field">
+            <label for="s-deposit">내 보증금</label>
+            <div class="input-suffix">
+              <input type="text" id="s-deposit" value="300,000,000" inputmode="numeric">
+              <span>원</span>
+            </div>
+            <div class="chips" aria-label="보증금 빠른 선택">
+              <button type="button" class="chip" data-fill="s-deposit" data-value="200000000">2억</button>
+              <button type="button" class="chip" data-fill="s-deposit" data-value="300000000">3억</button>
+              <button type="button" class="chip" data-fill="s-deposit" data-value="450000000">4.5억</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="card result-card" aria-live="polite">
+          <div class="res-head">
+            <div>
+              <h3>안전 진단</h3>
+              <p id="s-level-desc">–</p>
+            </div>
+            <span class="level-badge lv-safe" id="s-level">–</span>
+          </div>
+
+          <div class="gauge-box">
+            <div class="gauge">
+              <div class="gauge-top"><span>전세가율 <small>보증금 ÷ 매매가</small></span><b id="s-jeonse">–</b></div>
+              <div class="bar big"><i class="warm" id="s-jeonse-bar" style="--w:0%"></i></div>
+              <p class="gauge-tag" id="s-jeonse-tag">–</p>
+            </div>
+            <div class="gauge">
+              <div class="gauge-top"><span>부채비율 <small>(선순위 + 보증금) ÷ 매매가</small></span><b id="s-debt">–</b></div>
+              <div class="bar big"><i class="cool" id="s-debt-bar" style="--w:0%"></i></div>
+              <p class="gauge-tag" id="s-debt-tag">–</p>
+            </div>
+          </div>
+
+          <ul class="ded-list">
+            <li><span>내 보증금</span><b id="s-sum-deposit">–</b></li>
+            <li><span>매매 시세</span><b id="s-sum-market">–</b></li>
+            <li><span>선순위 합계</span><b id="s-sum-senior">–</b></li>
+            <li class="dim"><span>그중 다른 임차인 보증금</span><b id="s-sum-other">–</b></li>
+          </ul>
+
+          <div class="guar-box">
+            <div class="guar-row" id="s-hug-row">
+              <div class="guar-head">
+                <span class="guar-name">HUG · HF <small>전세보증금반환보증</small></span>
+                <span class="guar-status" id="s-hug-status">–</span>
+              </div>
+              <p class="guar-line">주택가격 <b id="s-hug-price">–</b> → 가입 가능 보증금 <b id="s-hug-max">–</b></p>
+              <p class="guar-detail" id="s-hug-detail">–</p>
+            </div>
+            <div class="guar-row" id="s-sgi-row">
+              <div class="guar-head">
+                <span class="guar-name">SGI서울보증 <small>전세금보장신용보험</small></span>
+                <span class="guar-status" id="s-sgi-status">–</span>
+              </div>
+              <p class="guar-line">가입 가능 보증금 <b id="s-sgi-max">–</b></p>
+              <p class="guar-detail" id="s-official-126">–</p>
+            </div>
+          </div>
+
+          <div class="advice">
+            <h4>이렇게 나온 이유</h4>
+            <ul id="s-advice"></ul>
+          </div>
+          <p class="fine">전세가율 70%·80%, 부채비율 80%·90%는 이 계산기가 쓰는 통상적 위험 구간입니다. HUG·HF는 보증금과 선순위 채권의 합이 주택가격의 90% 이내, 선순위 채권은 주택가액의 60%(단독·다가구는 80%) 이내여야 하며, SGI는 공시가격 130%를 주택가격으로 봅니다. 실제 가입 가능 여부는 임대인의 보증사고 이력·권리침해·위반건축물 여부 등 심사 항목에 따라 달라질 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="card sub-card">
+        <div class="sub-head">
+          <h3>계약 전 확인 체크리스트</h3>
+          <p>입력한 값으로 판정한 항목과, 직접 확인해야 하는 항목을 구분해 보여 드립니다.</p>
+        </div>
+        <ul class="chk-list" id="s-checks"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 체크리스트 글 -->
+  <section id="tips" class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">05</span>
+        <div>
+          <h2>전세사기, 이 다섯 가지만은 꼭 확인하세요</h2>
+          <p>전세사기 피해는 대부분 계약 전에 확인할 수 있었던 서류에서 드러납니다. 순서대로 확인하고 사진으로 남겨 두세요.</p>
+        </div>
+      </div>
+      <div class="tip-grid">
+        <article class="tip-card">
+          <span class="tip-badge">01</span>
+          <h3>등기부등본 을구부터</h3>
+          <p>갑구는 소유자, <strong>을구는 근저당</strong>입니다. 채권최고액이 보증금과 합쳐 시세의 90%를 넘으면 보증보험에 들 수 없습니다. 계약 당일과 잔금일, 두 번 떼어 보세요.</p>
+          <p class="tip-src">주택임대차보호법 제3조의2(우선변제권) · HUG 가입 기준</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-badge">02</span>
+          <h3>시세와 공시가격을 같이</h3>
+          <p>보증보험은 시세를 먼저 보고, 없으면 <strong>공시가격 × 140%</strong>를 씁니다. 빌라·다세대는 공시가격이 낮아 126% 룰에 걸리기 쉽습니다. 두 숫자를 함께 확인하세요.</p>
+          <p class="tip-src">HUG 전세보증금반환보증 상품안내</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-badge">03</span>
+          <h3>안심전세 앱 사전심사</h3>
+          <p>2026년 10월 30일부터 잔금 전에 <strong>가입 가능 여부를 미리 심사</strong>받을 수 있습니다. 계약금을 넣기 전에 신청하는 것이 안전합니다.</p>
+          <p class="tip-src">HUG 사전심사 제도(2026.10.30 시행)</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-badge">04</span>
+          <h3>전입신고와 확정일자는 잔금일</h3>
+          <p>대항력은 다음 날 0시, 우선변제권은 <strong>확정일자</strong>를 받아야 생깁니다. 전월세신고를 하면 신고 접수일에 확정일자가 자동으로 부여됩니다.</p>
+          <p class="tip-src">주택임대차보호법 제3조 · 부동산거래신고법 제6조의5</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-badge">05</span>
+          <h3>다가구는 다른 세입자까지</h3>
+          <p>다가구주택은 다른 임차인의 보증금도 선순위로 합산됩니다. 건축물대장과 <strong>확정일자 부여현황</strong>으로 앞선 세입자의 보증금을 확인하세요.</p>
+          <p class="tip-src">HUG 다가구 선순위 합산 기준(80%)</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-badge">06</span>
+          <h3>임대인 세금 체납 확인</h3>
+          <p>국세·지방세 완납증명서를 요구하세요. 세금 체납 주택은 경매로 넘어가기 쉽고, 그때 배당 순서에서 밀리면 보증금을 돌려받기 어렵습니다.</p>
+          <p class="tip-src">국세징수법 제109조(압류·매각) · 지방세징수법</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 기준표 -->
+  <section id="rates" class="section alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">06</span>
+        <div>
+          <h2>2026년 12월 기준표</h2>
+          <p>이 계산기가 쓰는 법정 수치와 근거입니다. 기준금리가 바뀌면 전환율 상한도 함께 움직입니다.</p>
+        </div>
+      </div>
+
+      <div class="rate-grid">
+        <div class="card rate-card">
+          <h3>전월세전환율 상한</h3>
+          <div class="table-scroll">
+<table class="rate-table">
+            <caption>주택임대차보호법 제7조의2 · 시행령 제9조</caption>
+            <tbody>
+              <tr><th scope="row">한국은행 기준금리</th><td><b>연 3.25%</b><small>2026.11.26 인상</small></td></tr>
+              <tr><th scope="row">시행령 가산 이율</th><td>연 2%p</td></tr>
+              <tr><th scope="row">시행령 상한</th><td>연 10%</td></tr>
+              <tr class="is-active"><th scope="row">적용 상한</th><td><b>연 5.25%</b><small>둘 중 낮은 비율</small></td></tr>
+            </tbody>
+          </table>
+        </div>
+          <p class="rate-note-line">기준금리가 0.25%p 오르면 상한도 0.25%p 오릅니다. 계약 시점의 기준금리로 다시 계산하세요.</p>
+          <table class="rate-table ladder">
+            <caption>기준금리별 전환율 상한 (연 10% 상한 적용 전)</caption>
+            <tbody>
+              <tr><th scope="row">기준금리 2.50%</th><td>4.50%</td></tr>
+              <tr><th scope="row">기준금리 2.75%</th><td>4.75%</td></tr>
+              <tr><th scope="row">기준금리 3.00%</th><td>5.00%</td></tr>
+              <tr class="is-active"><th scope="row">기준금리 3.25% <small>현행</small></th><td>5.25%</td></tr>
+              <tr><th scope="row">기준금리 3.50%</th><td>5.50%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card rate-card">
+          <h3>전세보증보험 기준</h3>
+          <div class="table-scroll">
+<table class="rate-table">
+            <caption>2026년 10월 말 기준 상품안내</caption>
+            <thead><tr><th scope="col">구분</th><th scope="col">HUG · HF</th><th scope="col">SGI서울보증</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">주택가격</th><td>시세 → 공시가 ×140%</td><td>시세 → 공시가 ×130%</td></tr>
+              <tr><th scope="row">담보인정비율</th><td>90%</td><td>90%</td></tr>
+              <tr><th scope="row">공시가 기준</th><td><b>126%</b></td><td><b>117%</b></td></tr>
+              <tr><th scope="row">보증금 한도</th><td>수도권 7억 / 그 외 5억</td><td>상품별 안내</td></tr>
+              <tr><th scope="row">선순위 한도</th><td>주택가액의 60%<br><small>단독·다가구 80%</small></td><td>심사 기준</td></tr>
+            </tbody>
+          </table>
+        </div>
+          <p class="rate-note-line">선순위가 없고 공시가격이 2억원인 빌라라면 HUG·HF 가입 한도는 2억 5,200만원(2억 × 1.26)입니다.</p>
+        </div>
+      </div>
+
+      <div class="card rate-card wide">
+        <h3>임대차 3법 한눈에</h3>
+        <div class="law-grid">
+          <div class="law-item">
+            <span class="law-tag">계약갱신청구권</span>
+            <p>임차인은 계약 만료 6개월~2개월 전에 갱신을 요구할 수 있고, 임대인은 정당한 사유 없이 거절하지 못합니다. <b>1회, 2년</b>입니다.</p>
+            <p class="law-src">주택임대차보호법 제6조의3</p>
+          </div>
+          <div class="law-item">
+            <span class="law-tag">전월세상한제</span>
+            <p>갱신 시 차임·보증금 증액은 <b>약정 금액의 5%</b>를 넘지 못합니다. 보증금과 월세를 합친 총액 기준이고, 증액 후 1년 내에는 다시 올릴 수 없습니다.</p>
+            <p class="law-src">같은 법 제6조의3 제3항, 제7조 제2항</p>
+          </div>
+          <div class="law-item">
+            <span class="law-tag">전월세신고제</span>
+            <p>보증금 <b>6천만원 초과</b> 또는 월세 <b>30만원 초과</b> 계약은 체결일부터 30일 안에 신고해야 합니다. 수도권 전역·광역시·세종 등 시 지역이 대상입니다.</p>
+            <p class="law-src">부동산 거래신고 등에 관한 법률 제6조의2, 시행령 제4조의3</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 FAQ -->
+  <section id="faq" class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">07</span>
+        <div>
+          <h2>자주 묻는 질문</h2>
+          <p>전환율·갱신·중개보수·보증보험에서 가장 많이 헷갈리는 부분만 모았습니다.</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>2026년 12월 법정 전월세전환율 상한은 몇 %인가요?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>연 <strong>5.25%</strong>입니다. 주택임대차보호법 제7조의2는 상한을 '연 10%'와 '한국은행 기준금리 + 연 2%p' 중 낮은 비율로 정하고, 시행령 제9조가 그 10%와 2%p를 규정합니다. 2026년 11월 26일 금융통화위원회가 기준금리를 3.00%에서 3.25%로 올려 3.25% + 2%p = 5.25%가 적용됩니다.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>전환율 상한을 넘겨 월세를 받으면 어떻게 되나요?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>초과분은 효력이 없습니다. 같은 법 제10조는 이 법을 위반한 약정 중 임차인에게 불리한 부분을 무효로 하고, 제10조의2는 초과 지급한 차임의 반환을 청구할 수 있게 합니다. 전세 3억원 중 5천만원을 남기고 6%로 전환해 월 125만원을 받는 조건이라면, 상한 5.25% 기준 월 109만 3,750원을 넘는 <strong>월 15만 6,250원</strong>이 반환 대상입니다.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>계약갱신 때 5%는 무엇의 5%인가요?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>보증금과 월세를 합친 금액의 5%입니다. <strong>보증금 + (월세 × 12)</strong>로 총액을 구한 뒤 그 5%를 넘지 못합니다(제6조의3 제3항, 제7조 제2항). 보증금 2억원·월세 50만원이면 총액 2억 600만원, 5%를 더한 상한은 2억 1,630만원입니다. 보증금만 올린다면 2억 1,030만원까지, 월세만 올린다면 월 135만 8,333원까지 가능합니다. 보증금을 3,000만원 올려 2억 3,000만원으로 하면 총액이 2억 3,600만원이 되어 상한을 넘습니다.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>중개보수(복비)는 얼마까지 줘야 하나요?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>상한요율과 한도액을 넘을 수 없고, 그 안에서 협의해 정합니다. 매매는 5천만원 미만 0.6%(한도 25만원), 5천만~2억원 0.5%(한도 80만원), 2억~9억원 0.4%, 9억~12억원 0.5%, 12억~15억원 0.6%, 15억원 이상 0.7%입니다. 임대차는 5천만원 미만 0.5%(한도 20만원), 5천만~1억원 0.4%(한도 30만원), 1억~6억원 0.3%, 6억~12억원 0.4%, 12억~15억원 0.5%, 15억원 이상 0.6%입니다.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>월세 계약의 중개보수는 어떤 금액에 요율을 곱하나요?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p><strong>보증금 + (월세 × 100)</strong>으로 거래금액을 산정하고, 이 금액이 5천만원 미만이면 <strong>보증금 + (월세 × 70)</strong>으로 다시 계산합니다. 보증금 1,000만원·월세 50만원이면 6,000만원이 되어 임대차 0.4% 구간, 상한 24만원이 됩니다.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>전세보증금반환보증은 어떤 집에 가입할 수 있나요?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>HUG·HF는 보증금과 선순위 채권의 합이 주택가격의 <strong>90%</strong> 이내여야 합니다. 주택가격은 시세를 먼저 보고 없으면 공시가격의 140%로 계산하므로, 선순위가 없는 빌라는 보증금이 공시가격의 <strong>126%</strong>를 넘으면 가입할 수 없습니다. SGI는 공시가격 130%를 쓰기 때문에 같은 자리의 숫자가 117%입니다. 보증금 한도는 HUG·HF 기준 수도권 7억원, 그 외 5억원입니다.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>전세가율이 몇 %면 위험한가요?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>이 계산기는 전세가율 70% 이하를 안전, 80% 이하를 주의, 80% 초과를 위험으로 봅니다. 선순위 근저당까지 더한 부채비율은 80% 이하 안전, 90% 이하 주의, 90% 초과 위험이고, 둘 중 나쁜 쪽을 최종 판정으로 씁니다. 전세가율 80%면 집값이 20%만 떨어져도 보증금이 매매가를 넘습니다.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>입력한 정보가 서버로 전송되나요?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>아니요. 모든 계산은 브라우저 안에서만 이루어지고 입력값은 어디에도 저장·전송되지 않습니다. 새로고침하면 입력값은 사라집니다. 자세한 내용은 <a href="privacy">개인정보처리방침</a>을 봐 주세요.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 광고 ③ 하단 멀티플렉스 ═════════════════════════════════════════════
+       위치 : FAQ 아래 · 푸터 위
+       형식 : 멀티플렉스 광고 — data-ad-format="autorelaxed"
+       배포 시 : 애드센스 &gt; 광고 &gt; 멀티플렉스 광고에서 슬롯을 발급한 뒤 주석을 풀고
+                data-ad-slot 값을 교체하세요. (상단·중간과 다른 슬롯)
+       <ins class="adsbygoogle" style="display:block"
+            data-ad-client="ca-pub-3132562341790872"
+            data-ad-slot="0000000003" data-ad-format="autorelaxed"></ins>
+       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <div class="wrap">
+    <aside class="ad-wrap ad-bottom" data-ad-position="bottom-multiplex" aria-label="광고 영역">
+      <p class="ad-note">ADVERTISEMENT · 하단 멀티플렉스</p>
+      <div class="ad-slot-box tall">
+        <span>멀티플렉스 광고 자리 (관련 콘텐츠형)</span>
+        <small>data-ad-slot="0000000003" · data-ad-format="autorelaxed"</small>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 11v9h13v-9"/><path d="M10 20v-6h4v6"/></svg>
+      </span>
+      전세·월세 계산기
+    </div>
+    <p class="foot-note">이 페이지의 계산 결과는 입력한 값과 공개된 법령·상품안내를 기준으로 한 <strong>참고용 추정치</strong>이며 법적 효력이 없습니다. 실제 계약·청구 전에는 등기부등본, 관할 지자체 조례, HUG·HF·SGI 상품안내를 직접 확인하세요.</p>
+    <ul class="foot-sources">
+      <li>한국은행 기준금리<span>2026.11.26</span></li>
+      <li>주택임대차보호법 시행령 제9조<span>시행 2026.7.1</span></li>
+      <li>공인중개사법 시행규칙 별표 1<span>2021.10.19</span></li>
+      <li>HUG 전세보증금반환보증<span>2026.10.30 사전심사</span></li>
+      <li>부동산거래신고법 시행령 제4조의3<span>시행 2026.10.1</span></li>
+    </ul>
+    <p class="foot-copy">© 2026 전세·월세 계산기 · 기준일 2026-12-16</p>
+    <p class="foot-legal"><a href="privacy">개인정보처리방침</a> · <a href="#top">맨 위로</a></p>
+  </div>
+</footer>
+
+<script src="data/rules-2026-12.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
