@@ -84,3 +84,9 @@ LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 tests/test_ui.
 3. `rent` 서브도메인 CNAME → Pages, SSL 확인
 4. `ads.txt`·`sitemap.xml` 접근 확인, 서치콘솔 속성·사이트맵 등록
 5. 기준금리 변경 시 `data/rules-2026-12.js` 갱신 (파일명 연도·월도 함께)
+
+## 배포 상태 (2026-12-16 12:20 KST)
+
+- 라이브: https://rent.1yeol.com  (Cloudflare Pages 프로젝트 `rent-calc`, `rent-calc-3ee.pages.dev`)
+- 애드센스 단위: 상단 `4135223417` · 중간 `1761350673` · 하단 `6822105663`
+- Git `main` 푸시 → Cloudflare Pages 자동 배포 (빌드 명령 없음, 출력 디렉터리 `/`)
